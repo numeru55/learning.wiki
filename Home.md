@@ -1,1 +1,1 @@
-Welcome to the -_- wiki!
+[[はじめに・形式化数学とは]]
